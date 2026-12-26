@@ -3,14 +3,13 @@ message: "Please cite this research report and specify the version used."
 title: "Partial ports and crossing fluctuations in the three-dimensional Lorentz mirror model"
 type: software
 authors:
-  - family-names: "JJIN HANZHE"
-version: 1.0.0
-date-released: 2026-11-03
+  - family-names: "JIN HANZHE"
+version: "1.0.1"
+date-released: "2026-12-27"
 repository-code: "https://github.com/SHIN09-git/mirror3d-partial-ports"
 abstract: "Unreviewed research report, compact observations and code for exact pure-retroreflection reduction and conditional three-dimensional partial-port fluctuation tests."
-license:
-  - MIT
-  - CC-BY-4.0
+url: "https://github.com/SHIN09-git/mirror3d-partial-ports/releases/tag/v1.0.1"
+license-url: "https://github.com/SHIN09-git/mirror3d-partial-ports/blob/v1.0.1/LICENSING.md"
 keywords:
   - Lorentz mirror model
   - crossing fluctuations

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 · 27 December 2026 · Licensing and author spelling only
+
+Corrected the author credit to JIN HANZHE in the report, supplement and attribution metadata. See [licensing scope](LICENSING.md) for the new source grant and the preserved earlier terms. The research content is unchanged.
+
 ## 1.0.0 — 3 November 2026
 
 First public GitHub release of the research report and its reproduction

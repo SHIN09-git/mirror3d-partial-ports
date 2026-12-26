@@ -1,8 +1,16 @@
+# Source release v1.0.1 · Licensing and author spelling only
+
+**JIN HANZHE** · 27 December 2026
+
+The [corrected report](../paper/paper.pdf) and [supplement](../paper/sm.pdf) retain the original research version, date, results and CC BY 4.0 grant. Their author credit and file metadata now use the correct spelling. The [source release](https://github.com/SHIN09-git/mirror3d-partial-ports/releases/tag/v1.0.1) uses [MITNC-1.1](../LICENSE) for the [specified original contributions](../LICENSING.md). The earlier grants and attachments remain unchanged.
+
+The following entry describes the original research edition. The author's spelling has been corrected here as well.
+
 # Version 1.0.0
 
 **Partial ports and crossing fluctuations in the three-dimensional Lorentz mirror model**
 
-JJIN HANZHE · 3 November 2026 · Research report, not peer reviewed
+JIN HANZHE · 3 November 2026 · Research report, not peer reviewed
 
 Pure retroreflection on part of a face reduces exactly, in each mirror
 environment, to counting selected connections in a fully open reference
@@ -23,10 +31,10 @@ The two release attachments are the [paper](https://github.com/SHIN09-git/mirror
 The [source archive](https://github.com/SHIN09-git/mirror3d-partial-ports/archive/refs/tags/v1.0.0.zip)
 contains the reproduction code, data, registrations, results and SHA-256 manifest.
 
-JJIN HANZHE provided directional guidance. Opus 5.5 proposed the initial
+JIN HANZHE provided directional guidance. Opus 5.5 proposed the initial
 plan. GPT-6 Astra (max) performed later research design, simulations, analysis,
 derivations and writing. There has been no external human expert review.
 The preregistrations were recorded locally without third-party timestamps.
 
-Code is licensed under [MIT](../LICENSE). Manuscript, figures, documentation
+Code is licensed under [MIT](../LICENSE-MIT.txt). Manuscript, figures, documentation
 and data are licensed under [CC BY 4.0](../LICENSE-DOCS).

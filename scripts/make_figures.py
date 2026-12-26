@@ -12,8 +12,8 @@ COL={'standard':'#1f657a','orthogonal':'#b44e31'}
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9,'axes.spines.top':False,'axes.spines.right':False,'axes.grid':True,'grid.alpha':.18,'savefig.dpi':180,'pdf.fonttype':42,'svg.hashsalt':'partial-ports-release'})
 def read(name):return json.loads((ROOT/'results'/f'{name}.json').read_text(encoding='utf-8-sig'))
 def save(fig,name,png=False):
-    OUT.mkdir(parents=True,exist_ok=True);fig.savefig(OUT/f'{name}.pdf',bbox_inches='tight',metadata={'CreationDate':None,'ModDate':None,'Creator':'JJIN HANZHE research release'})
-    if png:fig.savefig(OUT/f'{name}.png',bbox_inches='tight',metadata={'Software':'JJIN HANZHE research release'})
+    OUT.mkdir(parents=True,exist_ok=True);fig.savefig(OUT/f'{name}.pdf',bbox_inches='tight',metadata={'CreationDate':None,'ModDate':None,'Creator':'JIN HANZHE research release'})
+    if png:fig.savefig(OUT/f'{name}.png',bbox_inches='tight',metadata={'Software':'JIN HANZHE research release'})
     plt.close(fig)
 def curve(f,x,scaled=False):
     coeff=f.get('coefficients_scaled_x',f.get('coefficients'))
